@@ -30,13 +30,22 @@
  ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
  
  ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
- 
- ## SKETCH
+ 8.Now, draw two lines and use tangent constrain on the outer circle of the above one and
+outer circle of the center one.
+9.Repeat the same process on the below.
+10. Draw a circle of radius 20mm and use tangent constraint to tangent on the 21 mm and
+40mm circle then trim the unwanted parts
+11.Repeat the same process on the upper side and mirror it on the opposite side by using
+mirror option.
+ ## INPUT
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+ ##SKETCH:
+ <img width="1220" height="708" alt="Screenshot 2026-12-01 083043" src="https://github.com/user-attachments/assets/ac4eb86c-c9da-44a9-8d10-68beb5d02418" />
+
 
  ## OUTPUT
- 
+ <img width="1102" height="775" alt="Screenshot 2026-12-01 082558" src="https://github.com/user-attachments/assets/80b86019-8240-4151-bd7f-9d0907240288" />
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
