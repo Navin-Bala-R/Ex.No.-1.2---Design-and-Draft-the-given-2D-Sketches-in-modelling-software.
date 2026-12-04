@@ -38,7 +38,10 @@ outer circle of the center one.
 11.Repeat the same process on the upper side and mirror it on the opposite side by using
 mirror option.
  ## INPUT
+ 
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+ 
+ 
  ##SKETCH:
  <img width="1220" height="708" alt="Screenshot 2026-12-01 083043" src="https://github.com/user-attachments/assets/ac4eb86c-c9da-44a9-8d10-68beb5d02418" />
 
